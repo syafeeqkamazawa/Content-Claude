@@ -27,3 +27,4 @@ videos/_unbox/fonts/
 videos/_unbox/dl.log
 videos/_unbox/shots/
 videos/_unbox/tools/__pycache__/
+videos/*-render.log
