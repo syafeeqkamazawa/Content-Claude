@@ -17,3 +17,13 @@ videos/_lvl/.media/*.mp4
 videos/_eco/src/
 videos/_eco/.media/*.mp4
 videos/_eco/.media/
+
+# Roborock F25 batch (12 Dec): raw Drive downloads, cut shots, work files (originals on Drive)
+videos/_unbox/src/
+videos/_unbox/shots/
+videos/_unbox/shots_/
+videos/_unbox/.media/
+videos/_unbox/fonts/
+videos/_unbox/dl.log
+videos/_unbox/shots/
+videos/_unbox/tools/__pycache__/

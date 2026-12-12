@@ -109,6 +109,13 @@ otherwise for a specific video.
 - Older videos (before 21 Oct) used softer sentence-case captions in Plus
   Jakarta Sans at about 56px; don't go back to that unless the owner asks.
 
+- **Written-explainer videos, no speech (owner, 12 Dec, Roborock F25 RT Gen 2 "Unboxing Day" / "Cleaning Day"):** "Memang
+  tak ada bercakap ... video penerangan bertulis. Tulisan tu mesti motion dan font yang premium eksklusif sesuai dengan vibe
+  produk" — every USP from the product-page screenshots in detail, silent audio (owner adds his own music), smooth cuts, use
+  all clips, **no shot with a woman in it** (children are fine). Style after his reference (light paper page, footage in a
+  rounded card, kicker / headline with a red keyword / self-drawing line diagrams; full-frame shots with white type).
+  Template: `videos/_unbox/tools/` (shots.py, beats.py, rr.py, render.sh).
+
 ## Workflow
 
 - **Keep everything said, 0.5 s gaps (owner, 21 Nov — overrides the 5 Nov "no TikTok-risk lines" rule):**
