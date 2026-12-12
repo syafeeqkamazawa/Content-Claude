@@ -50,6 +50,10 @@ def rich(s, cls="w"):
         if not part:
             continue
         hot = part.startswith("*")
+        m = re.match(r"^([,.!?;:]+)(.*)$", part, re.S)
+        if m and out:              # punctuation right after a red keyword sticks to it (no stray space)
+            out[-1] = out[-1][:-len("</span></span>")] + html.escape(m.group(1)) + "</span></span>"
+            part = m.group(2)
         for w in part.strip("*").split():
             out.append(f'<span class="m"><span class="{cls}{" hot" if hot else ""}">{html.escape(w)}</span></span>')
     return " ".join(out)
