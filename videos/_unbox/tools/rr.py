@@ -148,7 +148,7 @@ def dia(kind, a):
         return svg(bars + T(320, 100, "Voice Alert", 44, weight=700) + T(320, 140, "+ lampu penunjuk status", 26, fill=MUTE, fam="Manrope", weight=500), 860, 200)
     if kind == "heat":      # 90 °C + heat waves
         waves = "".join(P(f"M{420 + k * 60} 130 C{395 + k * 60} 108 {445 + k * 60} 86 {420 + k * 60} 64 C{395 + k * 60} 42 {445 + k * 60} 30 {420 + k * 60} 14", "dr red") for k in range(3))
-        return svg(CNT(0, 150, 90, "", 150) + T(190, 150, "°C", 64, weight=300) + T(0, 192, a.get("lab", ""), 28, fill=MUTE, fam="Manrope", weight=500) + waves, 860, 210)
+        return svg(CNT(0, 150, 90, "", 150) + T(215, 150, "°C", 64, weight=300) + T(0, 192, a.get("lab", ""), 28, fill=MUTE, fam="Manrope", weight=500) + waves, 860, 210)
     if kind == "pct":       # ring fills to 99.99 %
         return svg(f'<circle cx="100" cy="100" r="80" fill="none" stroke="#D3D0C8" stroke-width="12"/>'
                    + P("M100 20 A80 80 0 1 1 99.9 20", "dr red", 'stroke-width="12"')
