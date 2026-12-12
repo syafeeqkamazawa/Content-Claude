@@ -119,7 +119,7 @@ def dia(kind, a):
     if kind == "suction":   # rings pulling inwards
         rings = "".join(f'<circle class="ring" cx="100" cy="100" r="{r}" fill="none" stroke="{RED if k == 0 else INK}" stroke-width="3"/>'
                         for k, r in enumerate((30, 55, 80)))
-        return svg(rings + CNT(250, 120, 20000, "comma", 110) + T(640, 120, "Pa", 48, weight=300)
+        return svg(rings + CNT(250, 120, 20000, "comma", 110) + T(700, 120, "Pa", 48, weight=300)
                    + T(250, 172, "kuasa sedutan", 28, fill=MUTE, fam="Manrope", weight=500), 860, 200)
     if kind == "edge":      # wall + roller with the < 1 mm gap
         return svg(P("M40 10 L40 190 M40 190 L520 190") + '<rect class="slide" x="60" y="110" width="300" height="76" rx="14" fill="none" stroke="#141414" stroke-width="3"/>'
