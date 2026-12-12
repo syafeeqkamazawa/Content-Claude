@@ -11,9 +11,12 @@ Clip -> video table (every clip in the folder is used once; src/tikdl.mp4 is the
   Unboxing Day: 20261210_170205 (parcel -> box), 20261211_110237 (parts out, assembly, water, dock), 20261211_111145
   Cleaning Day: 20261212_181902 (POV), 20261211_112215 (wide; the stretches with a woman are never used),
                 20261211_110737, 20261212_112132, 20261212_112101
+  Bedroom Day (added 12 Dec, "buat dua lagi"): 20261212_221834 (bedroom, FlatReach under the bed)
+  Detail Day: 20261212_222429 (narrow corridor, edges) + the unused end of 112215 (463-491, docking)
 """
-PROJ = {"u": "roborock-f25-unboxing", "c": "roborock-f25-cleaning"}
-TITLE = {"u": "Roborock F25 RT Gen 2 — Unboxing Day", "c": "Roborock F25 RT Gen 2 — Cleaning Day"}
+PROJ = {"u": "roborock-f25-unboxing", "c": "roborock-f25-cleaning", "b": "roborock-f25-bedroom", "d": "roborock-f25-detail"}
+TITLE = {"u": "Roborock F25 RT Gen 2 — Unboxing Day", "c": "Roborock F25 RT Gen 2 — Cleaning Day",
+         "b": "Roborock F25 RT Gen 2 — Bedroom Day", "d": "Roborock F25 RT Gen 2 — Detail Day"}
 
 BEATS = {
     "u": [
@@ -85,6 +88,40 @@ BEATS = {
         {"shots": ["c19"], "mode": "card", "kick": "SMART-CARE", "hd": "Semua *sendiri*", "dia": "smart",
          "pos": {"c19": "50% 60%"}},
         {"shots": ["c20"], "mode": "title", "kick": "CLEANING DAY · SELESAI", "title": ["RUMAH", "*BERSIH*"],
+         "sub": "Roborock F25 RT Gen 2 · Waranti rasmi 2 tahun · Dapatkan di beg kuning", "anim": "zoom"},
+    ],
+    "b": [
+        {"shots": ["b01"], "mode": "title", "kick": "ROBOROCK · F25 RT GEN 2", "title": ["BEDROOM", "*DAY*"],
+         "sub": "Hari ni bilik tidur — sampai ke bawah katil.", "anim": "zoom"},
+        {"shots": ["b02"], "mode": "full", "kick": "VAKUM + MOP", "hd": "Basah & kering, *satu sapuan*", "sub": "Lantai bilik dibersihkan sekali jalan.", "anim": "slide"},
+        {"shots": ["b03"], "mode": "card", "kick": "SEDUTAN", "hd": "Kuasa sedutan *20,000 Pa*", "dia": "suction",
+         "pos": {"b03": "50% 62%"}},
+        {"shots": ["b04"], "mode": "card", "kick": "ROLLER", "hd": "*450* sapuan seminit", "dia": "dial",
+         "a": {"to": 450, "unit": "RPM", "ux": 470, "lab": "tekanan ke bawah 20 N"}, "pos": {"b04": "50% 62%"}},
+        {"shots": ["b05"], "mode": "full", "kick": "SETERUSNYA…", "hd": "Cabaran: *bawah katil*", "sub": "Tempat yang selalu terlepas.", "anim": "out"},
+        {"shots": ["b06"], "mode": "card", "kick": "FLATREACH 2.0", "hd": "Rebah rata *180°*", "dia": "flat",
+         "pos": {"b06": "50% 58%"}},
+        {"shots": ["b07"], "mode": "card", "kick": "SERENDAH 12.5 CM", "hd": "Nipis — *masuk* bawah katil",
+         "dia": "big", "a": {"to": 12.5, "dec": 1, "unit": "cm", "ux": 400, "line": 560}, "pos": {"b07": "50% 58%"}},
+        {"shots": ["b08"], "mode": "full", "kick": "SEDUTAN KEKAL", "hd": "Rata pun, *kuasa penuh*", "sub": "Sedutan tak berkurang walaupun baring rata.", "anim": "zoom"},
+        {"shots": ["b09"], "mode": "card", "kick": "SWIVEL HEAD", "hd": "Lincah di *celah kaki katil*", "dia": "swivel",
+         "pos": {"b09": "50% 58%"}},
+        {"shots": ["b10"], "mode": "title", "kick": "BEDROOM DAY · SELESAI", "title": ["BILIK", "*BERSIH*"],
+         "sub": "Roborock F25 RT Gen 2 · Dapatkan di beg kuning", "anim": "zoom"},
+    ],
+    "d": [
+        {"shots": ["d01"], "mode": "title", "kick": "ROBOROCK · F25 RT GEN 2", "title": ["DETAIL", "*DAY*"],
+         "sub": "Tepi, sudut & celah sempit — jom tengok.", "anim": "zoom"},
+        {"shots": ["d02"], "mode": "card", "kick": "TEPI DINDING", "hd": "Rapat sampai *< 1 mm*", "dia": "edge",
+         "pos": {"d02": "50% 50%"}},
+        {"shots": ["d03"], "mode": "full", "kick": "CELAH SEMPIT", "hd": "Pusing di *ruang sempit*", "sub": "Swivel 70° — stabil & lincah dikawal.", "anim": "slide"},
+        {"shots": ["d04"], "mode": "full", "kick": "OPTIMIZED GLIDE", "hd": "Tolak *tanpa berat*", "sub": "Ringan setiap tolakan.", "anim": "out"},
+        {"shots": ["d05"], "mode": "card", "kick": "DUA TANGKI", "hd": "Air bersih & kotor *diasingkan*", "dia": "tanks",
+         "pos": {"d05": "50% 50%"}},
+        {"shots": ["d06"], "mode": "full", "kick": "SIAP?", "hd": "Pulang ke *dok*", "sub": "Cas + kering dalam satu dok.", "anim": "slide"},
+        {"shots": ["d07"], "mode": "card", "kick": "SELF-CLEANING", "hd": "Cuci sendiri *90 °C*", "dia": "heat",
+         "a": {"lab": "kemudian kering udara panas · 5 min / senyap 30 min"}, "pos": {"d07": "50% 62%"}},
+        {"shots": ["d08"], "mode": "title", "kick": "DETAIL DAY · SELESAI", "title": ["SETIAP", "*SUDUT*"],
          "sub": "Roborock F25 RT Gen 2 · Waranti rasmi 2 tahun · Dapatkan di beg kuning", "anim": "zoom"},
     ],
 }
