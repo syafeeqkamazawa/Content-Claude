@@ -29,7 +29,12 @@ D_ = [  # Detail Day: 20261212_222429 (POV, narrow corridor) + 112215 463-491 (d
     ("d01", "20261212_222429", 0.3, 5, 4.0), ("d02", "20261212_222429", 5, 10, 5.0), ("d03", "20261212_222429", 10, 14, 4.0),
     ("d04", "20261212_222429", 14, 17.5, 3.5), ("d05", "20261212_222429", 25, 33, 6.0), ("d06", "20261211_112215", 463, 472, 3.5),
     ("d07", "20261211_112215", 472, 482, 4.5), ("d08", "20261211_112215", 482, 491, 5.0)]
-SHOTS = {"u": U, "c": C, "b": B, "d": D_}
+S_ = [  # Setup Day (owner, 13 Dec, "1 lagi video"): parts of 110237 and 110737 that no other video uses; the title shots have
+    # no face behind the type (box alone, vacuum alone)
+    ("s01", "20261211_110237", 3.4, 6.0, 3.6), ("s02", "20261211_110237", 128, 148, 4.5), ("s03", "20261211_110237", 164, 184, 4.5),
+    ("s04", "20261211_110237", 270, 284, 4.0), ("s05", "20261211_110237", 432, 468, 5.0), ("s06", "20261211_110237", 552, 572, 5.0),
+    ("s07", "20261211_110237", 652, 666, 4.5), ("s08", "20261211_110737", 22, 36, 5.0), ("s09", "20261211_110237", 572, 582, 5.0)]
+SHOTS = {"u": U, "c": C, "b": B, "d": D_, "s": S_}
 
 
 def cut(sid, clip, a, b, dur, force=False):
@@ -48,6 +53,6 @@ def cut(sid, clip, a, b, dur, force=False):
 
 if __name__ == "__main__":
     from concurrent.futures import ThreadPoolExecutor
-    keys = sys.argv[1] if len(sys.argv) > 1 else "ucbd"
+    keys = sys.argv[1] if len(sys.argv) > 1 else "ucbds"
     with ThreadPoolExecutor(2) as ex:
         list(ex.map(lambda s: cut(*s), [s for k in keys for s in SHOTS[k]]))

@@ -12,11 +12,13 @@ Clip -> video table (every clip in the folder is used once; src/tikdl.mp4 is the
   Cleaning Day: 20261212_181902 (POV), 20261211_112215 (wide; the stretches with a woman are never used),
                 20261211_110737, 20261212_112132, 20261212_112101
   Bedroom Day (added 12 Dec, "buat dua lagi"): 20261212_221834 (bedroom, FlatReach under the bed)
+  Setup Day (13 Dec): unused parts of 20261211_110237 (3.4-6, 128-184, 270-284, 432-468, 552-582, 652-666) and 110737 (22-36)
   Detail Day: 20261212_222429 (narrow corridor, edges) + the unused end of 112215 (463-491, docking)
 """
-PROJ = {"u": "roborock-f25-unboxing", "c": "roborock-f25-cleaning", "b": "roborock-f25-bedroom", "d": "roborock-f25-detail"}
+PROJ = {"u": "roborock-f25-unboxing", "c": "roborock-f25-cleaning", "b": "roborock-f25-bedroom", "d": "roborock-f25-detail", "s": "roborock-f25-setup"}
 TITLE = {"u": "Roborock F25 RT Gen 2 — Unboxing Day", "c": "Roborock F25 RT Gen 2 — Cleaning Day",
-         "b": "Roborock F25 RT Gen 2 — Bedroom Day", "d": "Roborock F25 RT Gen 2 — Detail Day"}
+         "b": "Roborock F25 RT Gen 2 — Bedroom Day", "d": "Roborock F25 RT Gen 2 — Detail Day",
+         "s": "Roborock F25 RT Gen 2 — Setup Day"}
 
 BEATS = {
     "u": [
@@ -122,6 +124,26 @@ BEATS = {
         {"shots": ["d07"], "mode": "card", "kick": "SELF-CLEANING", "hd": "Cuci sendiri *90 °C*", "dia": "heat",
          "a": {"lab": "kemudian kering udara panas · 5 min / senyap 30 min"}, "pos": {"d07": "50% 62%"}},
         {"shots": ["d08"], "mode": "title", "kick": "DETAIL DAY · SELESAI", "title": ["SETIAP", "*SUDUT*"],
+         "sub": "Roborock F25 RT Gen 2 · Waranti rasmi 2 tahun · Dapatkan di beg kuning", "anim": "zoom"},
+    ],
+    "s": [
+        {"shots": ["s01"], "mode": "title", "kick": "ROBOROCK · F25 RT GEN 2", "title": ["SETUP", "*DAY*"],
+         "sub": "Dari kotak ke lantai — langkah demi langkah.", "anim": "zoom"},
+        {"shots": ["s02"], "mode": "card", "kick": "LANGKAH 01", "hd": "Pasang badan pada *kepala berus*",
+         "sub": "Ukuran siap pasang 263 × 242 × 1100 mm.", "pos": {"s02": "50% 50%"}},
+        {"shots": ["s03"], "mode": "full", "kick": "DALAM KOTAK", "hd": "*Roller* siap disertakan", "sub": "Roller berputar 450 RPM, tekanan 20 N ke lantai.", "anim": "slide"},
+        {"shots": ["s04"], "mode": "card", "kick": "DALAM KOTAK", "hd": "Berus *penyelenggaraan*", "dia": "list",
+         "a": {"items": ["Badan vakum", "Roller", "Dok cas & pengering", "Berus penyelenggaraan", "Penapis", "Kabel kuasa",
+                         "Manual pengguna"], "st": 0.35}, "pos": {"s04": "50% 45%"}},
+        {"shots": ["s05"], "mode": "card", "kick": "LANGKAH 02", "hd": "Pasang *tangki air*", "dia": "tanks",
+         "pos": {"s05": "50% 72%"}},
+        {"shots": ["s06"], "mode": "full", "kick": "LANGKAH 03", "hd": "Semak *kepala berus*", "sub": "FlatReach 2.0 — rebah rata 180°, nipis 12.5 cm.", "anim": "out"},
+        {"shots": ["s07"], "mode": "card", "kick": "LANGKAH 04", "hd": "Letak di *dok*", "dia": "dock",
+         "pos": {"s07": "50% 70%"}},
+        {"shots": ["s08"], "mode": "card", "kick": "LANGKAH 05", "hd": "Palam & *cas penuh*",
+         "dia": "pair", "a": {"l": {"to": 4, "unit": "jam", "ux": 80, "lab": "masa cas penuh"},
+                              "r": {"to": 4000, "unit": "mAh", "ux": 740, "lab": "kapasiti bateri"}}, "pos": {"s08": "50% 45%"}},
+        {"shots": ["s09"], "mode": "title", "kick": "SETUP DAY · SELESAI", "title": ["SEDIA", "*GUNA*"],
          "sub": "Roborock F25 RT Gen 2 · Waranti rasmi 2 tahun · Dapatkan di beg kuning", "anim": "zoom"},
     ],
 }
